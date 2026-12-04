@@ -10,17 +10,31 @@
 <h1 align="center">DRMD (Digital Reference Material Document) AI Generator</h1>
 
 <p align="center">
-  <a href="https://github.com/BAMresearch/drmd-generator/actions/workflows/pages.yml"><img src="https://github.com/BAMresearch/drmd-generator/actions/workflows/pages.yml/badge.svg" alt="Publish on GitHub Pages"></a>
+  <a href="https://github.com/QI-Data-Lab/drmd-generator/actions/workflows/pages.yml"><img src="https://github.com/QI-Data-Lab/drmd-generator/actions/workflows/pages.yml/badge.svg" alt="Publish on GitHub Pages"></a>
   <img src="https://img.shields.io/badge/version-1.0.0-0F2F6D" alt="Version 1.0.0">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-EUPL--1.2-0F2F6D" alt="Licence: EUPL-1.2"></a>
-  <a href="https://bamresearch.github.io/drmd-generator/"><img src="https://img.shields.io/badge/open-in%20the%20browser-0096DC" alt="Open the generator in the browser"></a>
+  <a href="https://qi-data-lab.github.io/drmd-generator/"><img src="https://img.shields.io/badge/open-in%20the%20browser-0096DC" alt="Open the generator in the browser"></a>
 </p>
 
 Create machine-readable Digital Reference Material Documents (DRMD): enter them by hand, open and edit existing ones, or convert reference material certificates and product information sheets from PDF with AI.
 
-**Version 1.0.0** · Runs in the browser · No installation · **[Open the generator](https://bamresearch.github.io/drmd-generator/)**
+**Version 1.0.0** · Runs in the browser · No installation · **[Open the generator](https://qi-data-lab.github.io/drmd-generator/)**
 
 ---
+
+## GitHub Pages deployment
+
+This repository hosts the demonstrator at **<https://qi-data-lab.github.io/drmd-generator/>**.
+The application runs entirely in the browser; GitHub Pages requires no server or API keys.
+For AI conversion, users enter their own provider key in **AI settings**.
+
+In **Settings → Pages**, select **GitHub Actions** as the publishing source. The
+[Pages workflow](.github/workflows/pages.yml) publishes the checked-in
+`DRMD-Generator.html` as both `index.html` and `DRMD-Generator.html`. It runs when
+that file or the workflow changes on `main`, and can also be started manually
+from **Actions → Publish on GitHub Pages → Run workflow**.
+After rebuilding the application from `source/`, copy the resulting
+`source/dist/DRMD-Generator.html` to the repository root and commit it to deploy.
 
 ## Video guide
 
@@ -78,7 +92,7 @@ Nothing needs to be installed, and no administrator rights are required.
 ## Getting started
 
 1. Open the generator in Chrome or Edge, in one of two ways:
-   - **Online:** go to <https://bamresearch.github.io/drmd-generator/>
+   - **Online:** go to <https://qi-data-lab.github.io/drmd-generator/>
    - **As a file:** download **`DRMD-Generator.html`** from the [latest release](../../releases/latest) and open it, either by double-clicking it or by dragging it into a browser window.
 2. The generator opens on **Home**, which describes the three ways of working:
    - **Manual entry:** click **New DRMD** and fill in the tabs from **Administrative** to **Statements**.
@@ -228,7 +242,7 @@ The generator connects to the internet only for these tasks. If your organisatio
 | Reading the certificates (only the provider you choose) | `generativelanguage.googleapis.com` (Google Gemini), `api.openai.com`, `api.anthropic.com`, `api.mistral.ai`, `dashscope-intl.aliyuncs.com` / `dashscope-us.aliyuncs.com` / `dashscope.aliyuncs.com` (Qwen, by region), `openrouter.ai` |
 | CAS numbers and InChIKeys of substances | `pubchem.ncbi.nlm.nih.gov` |
 | ROR IDs of organisations | `api.ror.org` |
-| Opening the generator online (not needed for the file) | `bamresearch.github.io` |
+| Opening the generator online (not needed for the file) | `qi-data-lab.github.io` |
 
 Links to the DRMD guidance document and the video guide open only when you click them. Without these addresses the form can still be filled in by hand, validated and exported.
 
